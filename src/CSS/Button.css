@@ -1,0 +1,14 @@
+.common-button {
+  padding: 9px 18px;
+  margin: 10px;
+  border: 1px solid #57e2db;
+  border-radius: 7px;
+  background: transparent;
+  color:white;
+  cursor: pointer;
+  gap: 5px;
+}
+.signup-button {
+  background: #57e2db;
+  color: white;
+}
