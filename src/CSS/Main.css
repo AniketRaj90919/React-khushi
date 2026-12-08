@@ -1,0 +1,32 @@
+.main-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 50px;
+  padding: 70px 9%;
+}
+
+.main-text {
+  width: 40%;
+}
+
+.main-text h1 {
+  font-size: 32px;
+  margin-bottom: 20px;
+  color: #202020;
+}
+
+.main-text p {
+  font-size: 14px;
+  line-height: 1.5;
+  
+}
+
+.account-button{
+   background-color: #fff;
+   border: 1px solid #48d9d6;
+   padding: 10px 20px;
+   border-radius: 10px;
+   font-size: 12px;
+
+}

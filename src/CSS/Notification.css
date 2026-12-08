@@ -1,0 +1,153 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #f0f2f3;
+    color: black;
+    /* overflow: hidden; */
+}
+
+.notification-page {
+    height: 100vh;
+    overflow: hidden;
+}
+
+
+/* .notification-content {
+    position: fixed;
+    top: 60px;
+    left: 290px;
+    right: 0;
+    bottom: 0;
+    padding: 20px 15px;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+.notification-box {
+    width: 100%;
+    height: 100%;
+    background: #fafaff;
+    border: 2px solid #57e2db;
+    border-top: 3px solid #57e2db;
+    border-radius: 17px;
+    padding: 22px;
+    box-shadow: 0 0 8px rgb(0 0 0 / 5%);
+} */
+ .notification-content {
+    position: fixed;
+    top: 60px;
+    left: 270px;
+    right: 0;
+    bottom: 0;
+    padding: 25px;
+    overflow: hidden;
+}
+
+.notification-box {
+    width: 100%;
+    height: 100%;
+    background: #fafaff;
+    border: 2px solid #57e2db;
+    border-top: 5px solid #57e2db;
+    border-radius: 20px;
+    padding: 30px;
+    overflow: hidden;
+    box-shadow: 0 0 10px rgb(0, 0, 0, 0.08);
+}
+
+
+.notification-box h2 {
+    font-size: 20px;
+    margin-bottom: 22px;
+}
+
+.notification-subtitle,
+.recent-activity-title {
+    display: flex;
+    align-items: center;
+    gap: 3px;
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+
+
+.notification-description {
+    font-size: 12px;
+    color: #444;
+    margin-bottom: 14px;
+}
+
+
+.notification-options {
+    display: flex;
+    gap: 12px;
+    width: 95%;
+    margin-bottom: 22px;
+}
+
+.notification-option {
+    flex: 1;
+    min-height: 150px;
+    padding: 11px 13px;
+    background: #f0f2f3;
+    border: 1px solid #8ce0dc;
+    border-radius: 9px;
+}
+
+.notification-option h4,
+.recent-activity-card h4 {
+    font-size: 12px;
+    margin-bottom: 4px;
+}
+
+.notification-option p,
+.recent-activity-card p {
+    font-size: 10px;
+    color: #444;
+    margin-bottom: 5px;
+}
+
+.notification-option label {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 12px;
+    color: #444;
+}
+
+.notification-option input {
+    width: 20px;
+    height: 15px;
+    accent-color: #57cfc8;
+}
+
+
+.recent-activity-title {
+    margin-bottom: 10px;
+}
+
+.recent-activity-card {
+    width: 95%;
+    min-height: 130px;
+    padding: 12px 14px;
+    background: #f0f2f3;
+    border: 1px solid #8ce0dc;
+    border-radius: 9px;
+}
+
+.recent-activity-card small {
+    display: block;
+    font-size: 13px;
+    color: #444;
+}
+.notification-icon {
+    font-size: 17px;
+    color: #48c9c1;
+    margin-right: 0;
+    vertical-align: middle;
+}

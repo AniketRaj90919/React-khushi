@@ -1,0 +1,22 @@
+.dashboard-header {
+    position: fixed;
+
+    top: 0;
+    left: 240px;
+    right: 0;
+
+    height: 60px;
+
+    background: #17358a;
+    color: white;
+
+    padding: 0 50px;
+
+    display: flex;
+    align-items: center;
+}
+
+.dashboard-header h3 {
+    font-size: 20px;
+    padding-left: 15px;
+}

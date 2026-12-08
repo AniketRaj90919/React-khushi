@@ -1,0 +1,18 @@
+.footer {
+  background: #0d2b70;
+  color: white;
+  padding: 25px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer p {
+  font-size: 13px;
+  margin: 0;
+}
+
+.footer-buttons {
+  /* display: flex; */
+  gap: 10px;
+}

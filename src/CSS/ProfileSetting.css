@@ -1,0 +1,155 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #f0f2f3;
+    color: black;
+    /* overflow: hidden; */
+}
+
+
+.profile-page {
+    min-height: 100vh;
+    overflow: hidden;
+}
+
+.profile-content {
+    position: fixed;
+    top: 60px;
+    left: 270px;
+    right: 0;
+    bottom: 0;
+    padding: 25px;
+    overflow: hidden;
+}
+
+
+.profile-box {
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    background: #fafaff;
+    border: 2px solid #57e2db;
+    border-top: 5px solid #57e2db;
+    border-radius: 20px;
+    padding: 30px;
+    overflow-y: auto;
+    overflow-x: hidden;
+    scrollbar-width: none;
+    box-shadow: 0 0 10px rgb(0, 0, 0, 0.08);
+
+}
+.profile-box::-webkit-scrollbar {
+    display: none;
+}
+
+.profile-box h2 {
+    font-size: 16px;
+    margin-bottom: 14px;
+}
+
+.profile-box h3 {
+    font-size: 17px;
+    margin-top: 18px;
+    margin-bottom: 16px;
+}
+
+
+
+.profile-row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 17px;
+    row-gap: 14px;
+    margin-bottom: 18px;
+}
+
+.profile-field {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.profile-field label {
+    font-size: 14px;
+    font-weight: normal;
+    color: #222;
+    font-weight: 500;
+}
+
+.profile-field input,
+.profile-field textarea {
+    width: 100%;
+    height: 40px;
+    padding: 9px 13px;
+    border: none;
+    border-radius: 9px;
+    outline: none;
+    background: #f0f2f3;
+    font-size: 11px;
+    color: #333;
+}
+
+.profile-field input:focus,
+.profile-field textarea:focus {
+    border: 1px solid #57e2db;
+}
+
+.full-field textarea {
+    width: 100%;
+    height: 110px;
+    padding: 12px;
+    border: none;
+    border-radius: 9px;
+    background: #f0f2f3;
+    font-size: 14px;
+    resize: none;
+
+}
+
+.full-field {
+    width: 100%;
+    margin-bottom: 18px;
+}
+
+
+
+.profile-buttons button {
+    width: 130px;
+    height: 35px;
+    padding: 0 14px;
+    border: 1px solid #57e2db;
+    border-radius: 8px;
+    background: transparent;
+    color: #222;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.profile-buttons .save-button {
+    background: #48c9c1;
+    color: white;
+    border-color: #48c9c1;
+}
+
+.profile-buttons {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 15px;
+    margin-top: 18px;
+}
+
+.profile-success-message {
+    background: #d4edda;
+    color: #155724;
+    padding: 10px 15px;
+    border-radius: 5px;
+    font-size: 14px;
+    margin-right: auto;
+}
